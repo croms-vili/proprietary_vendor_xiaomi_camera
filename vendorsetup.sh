@@ -34,10 +34,8 @@ cat vendor/xiaomi/camera/proprietary/system/priv-app/MiuiCamera/MiuiCamera.apk.p
 
 # Camera patches
 echo 'Applying MIUI camera patches'
-apply_patch "frameworks/base" "memecam/0001-camera-Add-backwards-compatible-CaptureResultExtras-.patch"
 apply_patch "frameworks/base" "memecam/0002-core-camera2-StreamConfigurationMap-add-constructor-.patch"
 
 # Device as Webcam camera related patch
 echo 'Applying DeviceWebcamService patches'
 apply_patch "packages/services/DeviceAsWebcam" "DeviceAsWebcam/0001-yuv-reswizzling.patch"
-apply_patch "vendor/qcom/opensource/usb" "DeviceAsWebcam/0002-disable-1080p-advertising.patch"
